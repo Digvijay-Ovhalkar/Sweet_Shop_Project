@@ -26,8 +26,8 @@ Built with **React, Node.js, Express, PostgreSQL, and Prisma**.
 
 ### 1️⃣ Clone Repository
 
-git clone https://github.com/yourusername/sweet-shop.git
-cd sweet-shop
+git clone https://github.com/Digvijay-Ovhalkar/Sweet_Shop_Project.git
+cd Sweet_Shop_Project
 
 
 ### 2️⃣ Setup Environment
